@@ -11,14 +11,14 @@ const translations = {
       bookNow: 'Book Now'
     },
     hero: {
-      title: 'MIRISSA SNORKELING EXPERIENCE',
-      subtitle: 'Discover the incredible underwater world of Sri Lanka',
+      title: 'MIRISSA IN SNORKELING ACTIVITIES',
+      subtitle: 'Discover the incredible underwater world with the best Mirissa Diving team',
       cta: 'BOOK A TOUR'
     },
     about: {
       title: 'About Us',
       subtitle: 'Your Gateway to Sri Lanka\'s Marine Paradise',
-      description: 'Welcome to Mirissa Snorkeling Experience, where adventure meets the crystal-clear waters of the Indian Ocean. Located in the picturesque coastal town of Mirissa, Sri Lanka, we offer unforgettable snorkeling experiences that bring you face-to-face with magnificent sea turtles, vibrant coral reefs, playful dolphins, and an incredible array of marine life.',
+      description: 'Welcome to Mirissa in Snorkeling Activities, where adventure meets the crystal-clear waters of the Indian Ocean. Located in the picturesque coastal town of Mirissa, Sri Lanka, we offer unforgettable Mirissa Diving and snorkeling experiences that bring you face-to-face with magnificent sea turtles, vibrant coral reefs, playful dolphins, and an incredible array of marine life.',
       mission: 'Our mission is to share the beauty of Sri Lanka\'s underwater world while promoting sustainable tourism and marine conservation. With our experienced local guides and top-quality equipment, we ensure every guest has a safe, memorable, and magical experience beneath the waves.'
     },
     tours: {
@@ -37,7 +37,7 @@ const translations = {
     },
     whyUs: {
       title: 'Why Choose Us',
-      subtitle: 'The best snorkeling experience in Sri Lanka',
+      subtitle: 'The best Mirissa in Snorkeling Activities in Sri Lanka',
       safety: '100% Safety Guaranteed',
       safetyDesc: 'Your safety is our top priority with certified guides and quality equipment',
       guides: 'Experienced Local Guides',
@@ -70,7 +70,7 @@ const translations = {
       q4: 'Are the tours suitable for children?',
       a4: 'Yes! We offer family-friendly tours with experienced guides who specialize in making kids comfortable in the water.',
       q5: 'How long are the snorkeling tours?',
-      a5: 'Our standard tours are 2-3 hours, but we also offer half-day and full-day adventures.'
+      a5: 'Our standard tours are 2 hours, but we also offer half-day and full-day adventures.'
     },
     destinations: {
       title: 'Top Destinations in Sri Lanka',
@@ -82,7 +82,7 @@ const translations = {
       followUs: 'Follow Us',
       newsletter: 'Newsletter',
       subscribe: 'Subscribe',
-      copyright: '© 2024 Mirissa Snorkeling Experience. All rights reserved.',
+      copyright: '© 2024 Mirissa in Snorkeling Activities. All rights reserved.',
       emailPlaceholder: 'Enter your email'
     }
   },
@@ -96,14 +96,14 @@ const translations = {
       bookNow: 'Jetzt Buchen'
     },
     hero: {
-      title: 'MIRISSA SCHNORCHEL-ERLEBNIS',
+      title: 'MIRISSA IN SNORKELING ACTIVITIES',
       subtitle: 'Entdecken Sie die unglaubliche Unterwasserwelt Sri Lankas',
       cta: 'TOUR BUCHEN'
     },
     about: {
       title: 'Über Uns',
       subtitle: 'Ihr Tor zum Meeresparadies Sri Lankas',
-      description: 'Willkommen bei Mirissa Snorkeling Experience, wo Abenteuer auf das kristallklare Wasser des Indischen Ozeans trifft. Gelegen in der malerischen Küstenstadt Mirissa, Sri Lanka, bieten wir unvergessliche Schnorchelerlebnisse, die Sie mit majestätischen Meeresschildkröten, lebhaften Korallenriffen, verspielten Delfinen und einer unglaublichen Vielfalt an Meereslebewesen zusammenbringen.',
+      description: 'Willkommen bei Mirissa in Snorkeling Activities, wo Abenteuer auf das kristallklare Wasser des Indischen Ozeans trifft. Gelegen in der malerischen Küstenstadt Mirissa, Sri Lanka, bieten wir unvergessliche Schnorchelerlebnisse, die Sie mit majestätischen Meeresschildkröten, lebhaften Korallenriffen, verspielten Delfinen und einer unglaublichen Vielfalt an Meereslebewesen zusammenbringen.',
       mission: 'Unsere Mission ist es, die Schönheit der Unterwasserwelt Sri Lankas zu teilen und gleichzeitig nachhaltigen Tourismus und Meeresschutz zu fördern.'
     },
     tours: {
@@ -167,7 +167,7 @@ const translations = {
       followUs: 'Folgen Sie Uns',
       newsletter: 'Newsletter',
       subscribe: 'Abonnieren',
-      copyright: '© 2024 Mirissa Schnorchel-Erlebnis. Alle Rechte vorbehalten.',
+      copyright: '© 2024 Mirissa in Snorkeling Activities. Alle Rechte vorbehalten.',
       emailPlaceholder: 'E-Mail eingeben'
     }
   },
@@ -181,14 +181,14 @@ const translations = {
       bookNow: 'Réserver'
     },
     hero: {
-      title: 'EXPÉRIENCE PLONGÉE MIRISSA',
+      title: 'MIRISSA IN SNORKELING ACTIVITIES',
       subtitle: 'Découvrez l\'incroyable monde sous-marin du Sri Lanka',
       cta: 'RÉSERVER UN TOUR'
     },
     about: {
       title: 'À Propos de Nous',
       subtitle: 'Votre Porte vers le Paradis Marin du Sri Lanka',
-      description: 'Bienvenue chez Mirissa Snorkeling Experience, où l\'aventure rencontre les eaux cristallines de l\'océan Indien. Situés dans la pittoresque ville côtière de Mirissa, au Sri Lanka, nous offrons des expériences de plongée inoubliables qui vous rapprochent des majestueuses tortues de mer, des récifs coralliens vibrants, des dauphins joueurs et d\'une incroyable variété de vie marine.',
+      description: 'Bienvenue chez Mirissa in Snorkeling Activities, où l\'aventure rencontre les eaux cristallines de l\'océan Indien. Situés dans la pittoresque ville côtière de Mirissa, au Sri Lanka, nous offrons des expériences de plongée inoubliables qui vous rapprochent des majestueuses tortues de mer, des récifs coralliens vibrants, des dauphins joueurs et d\'une incroyable variété de vie marine.',
       mission: 'Notre mission est de partager la beauté du monde sous-marin du Sri Lanka tout en promouvant le tourisme durable et la conservation marine.'
     },
     tours: {
@@ -252,7 +252,7 @@ const translations = {
       followUs: 'Suivez-Nous',
       newsletter: 'Newsletter',
       subscribe: 'S\'abonner',
-      copyright: '© 2024 Expérience Plongée Mirissa. Tous droits réservés.',
+      copyright: '© 2024 Mirissa in Snorkeling Activities. Tous droits réservés.',
       emailPlaceholder: 'Entrez votre email'
     }
   },
@@ -266,14 +266,14 @@ const translations = {
       bookNow: 'Забронировать'
     },
     hero: {
-      title: 'СНОРКЕЛИНГ В МИРИССЕ',
+      title: 'MIRISSA IN SNORKELING ACTIVITIES',
       subtitle: 'Откройте невероятный подводный мир Шри-Ланки',
       cta: 'ЗАБРОНИРОВАТЬ ТУР'
     },
     about: {
       title: 'О Нас',
       subtitle: 'Ваш путь к морскому раю Шри-Ланки',
-      description: 'Добро пожаловать в Mirissa Snorkeling Experience, где приключения встречаются с кристально чистыми водами Индийского океана. Расположенные в живописном прибрежном городе Мирисса, Шри-Ланка, мы предлагаем незабываемые впечатления от снорклинга, которые сближают вас с величественными морскими черепахами, яркими коралловыми рифами, игривыми дельфинами и невероятным разнообразием морской жизни.',
+      description: 'Добро пожаловать в Mirissa in Snorkeling Activities, где приключения встречаются с кристально чистыми водами Индийского океана. Расположенные в живописном прибрежном городе Мирисса, Шри-Ланка, мы предлагаем незабываемые впечатления от снорклинга, которые сближают вас с величественными морскими черепахами, яркими коралловыми рифами, игривыми дельфинами и невероятным разнообразием морской жизни.',
       mission: 'Наша миссия - делиться красотой подводного мира Шри-Ланки, продвигая устойчивый туризм и охрану морской среды.'
     },
     tours: {
@@ -337,7 +337,7 @@ const translations = {
       followUs: 'Мы в Соцсетях',
       newsletter: 'Рассылка',
       subscribe: 'Подписаться',
-      copyright: '© 2024 Сноркелинг в Мириссе. Все права защищены.',
+      copyright: '© 2024 Mirissa in Snorkeling Activities. Все права защищены.',
       emailPlaceholder: 'Введите email'
     }
   }

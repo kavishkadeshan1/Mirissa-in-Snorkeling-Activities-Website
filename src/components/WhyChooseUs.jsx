@@ -40,17 +40,22 @@ function WhyChooseUs() {
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.2,
+        staggerChildren: 0.15,
+        delayChildren: 0.2
       },
     },
   }
 
   const itemVariants = {
-    hidden: { opacity: 0, y: 30 },
+    hidden: { opacity: 0, y: 50, scale: 0.9 },
     visible: {
       opacity: 1,
       y: 0,
-      transition: { duration: 0.6 },
+      scale: 1,
+      transition: { 
+        duration: 0.6,
+        ease: [0.25, 0.46, 0.45, 0.94]
+      },
     },
   }
 
@@ -59,9 +64,23 @@ function WhyChooseUs() {
       ref={ref}
       className="py-20 md:py-32 bg-cream relative overflow-hidden"
     >
-      {/* Decorative Background */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-ocean-blue/5 rounded-full -translate-y-1/2 translate-x-1/2" />
-      <div className="absolute bottom-0 left-0 w-64 h-64 bg-sunset-orange/5 rounded-full translate-y-1/2 -translate-x-1/2" />
+      {/* Decorative Background with Animation */}
+      <motion.div 
+        className="absolute top-0 right-0 w-96 h-96 bg-ocean-blue/5 rounded-full -translate-y-1/2 translate-x-1/2"
+        animate={{ 
+          scale: [1, 1.1, 1],
+          rotate: [0, 5, 0]
+        }}
+        transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
+      />
+      <motion.div 
+        className="absolute bottom-0 left-0 w-64 h-64 bg-sunset-orange/5 rounded-full translate-y-1/2 -translate-x-1/2"
+        animate={{ 
+          scale: [1, 1.15, 1],
+          rotate: [0, -5, 0]
+        }}
+        transition={{ duration: 12, repeat: Infinity, ease: 'easeInOut' }}
+      />
 
       <div className="container mx-auto px-4 md:px-8 relative z-10">
         {/* Section Header */}
@@ -69,12 +88,17 @@ function WhyChooseUs() {
           className="text-center mb-16"
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
           <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-deep-brown mb-4">
             {t('whyUs.title')}
           </h2>
-          <div className="w-24 h-1 bg-sunset-orange mx-auto mb-4" />
+          <motion.div 
+            className="w-24 h-1 bg-sunset-orange mx-auto mb-4"
+            initial={{ scaleX: 0 }}
+            animate={isInView ? { scaleX: 1 } : {}}
+            transition={{ duration: 0.8, delay: 0.3 }}
+          />
           <p className="text-xl text-deep-brown/70">
             {t('whyUs.subtitle')}
           </p>
@@ -91,25 +115,35 @@ function WhyChooseUs() {
             <motion.div
               key={index}
               variants={itemVariants}
-              whileHover={{ y: -10 }}
-              className="bg-white rounded-2xl p-8 shadow-card hover:shadow-card-hover transition-all duration-300 text-center group"
+              whileHover={{ 
+                y: -12, 
+                scale: 1.03,
+                boxShadow: '0 25px 50px -12px rgba(74, 44, 24, 0.25)'
+              }}
+              transition={{ duration: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}
+              className="relative bg-white rounded-2xl p-8 shadow-lg transition-all duration-500 text-center group overflow-hidden"
             >
+              {/* Gradient border effect */}
+              <motion.div 
+                className="absolute inset-0 bg-gradient-to-br from-sunset-orange/20 via-transparent to-ocean-blue/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl"
+              />
+              
               {/* Icon */}
               <motion.div
-                whileHover={{ rotate: 360 }}
-                transition={{ duration: 0.6 }}
-                className={`w-20 h-20 ${feature.color} rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300`}
+                whileHover={{ rotate: 360, scale: 1.15 }}
+                transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
+                className={`relative w-20 h-20 ${feature.color} rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl transition-all duration-500`}
               >
                 <feature.icon size={36} className="text-white" />
               </motion.div>
 
               {/* Title */}
-              <h3 className="font-heading text-xl font-bold text-deep-brown mb-3">
+              <h3 className="relative font-heading text-xl font-bold text-deep-brown mb-3">
                 {feature.title}
               </h3>
 
               {/* Description */}
-              <p className="text-deep-brown/70 text-sm leading-relaxed">
+              <p className="relative text-deep-brown/70 text-sm leading-relaxed">
                 {feature.description}
               </p>
             </motion.div>

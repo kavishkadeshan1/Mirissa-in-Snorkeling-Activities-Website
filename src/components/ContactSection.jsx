@@ -27,9 +27,13 @@ function ContactSection() {
     e.preventDefault()
     setIsSubmitting(true)
     
-    // Simulate form submission
-    await new Promise((resolve) => setTimeout(resolve, 1500))
+    // Create WhatsApp message with all form details
+    const whatsappMessage = `*New Contact Form Message*%0A%0A*Name:* ${formData.name}%0A*Email:* ${formData.email}%0A*Message:*%0A${formData.message}`
     
+    // Open WhatsApp with the message
+    window.open(`https://wa.me/94772418219?text=${whatsappMessage}`, '_blank')
+    
+    // Show success message
     setSubmitStatus('success')
     setFormData({ name: '', email: '', message: '' })
     setIsSubmitting(false)
@@ -41,14 +45,14 @@ function ContactSection() {
     {
       icon: Phone,
       label: t('contact.phone'),
-      value: '+94 71 526 4427',
-      href: 'tel:+94715264427',
+      value: '+94 77 241 8219',
+      href: 'tel:+94772418219',
     },
     {
       icon: Mail,
       label: t('contact.emailLabel'),
-      value: 'info@mirissasnorkeling.com',
-      href: 'mailto:info@mirissasnorkeling.com',
+      value: 'mirissasnokerling@gmail.com',
+      href: 'mailto:mirissasnokerling@gmail.com',
     },
     {
       icon: MapPin,
@@ -207,10 +211,8 @@ function ContactSection() {
             </div>
 
             {/* WhatsApp Button */}
-            <br />
-            <br />
             <motion.a
-              href="https://wa.me/94715264427?text=Hi!%20I'm%20interested%20in%20Mirissa%20Snorkeling%20Experience.%20I'd%20like%20to%20book%20a%20tour."
+              href="https://wa.me/94772418219?text=Hi!%20I'm%20interested%20in%20Mirissa%20Snorkeling%20Experience.%20I'd%20like%20to%20book%20a%20tour."
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.02 }}
@@ -224,14 +226,14 @@ function ContactSection() {
             {/* Map */}
             <div className="rounded-2xl overflow-hidden shadow-card h-[300px] mt-6">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15899.882546671873!2d80.45139!3d5.9467!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae139e6c47bf1a7%3A0x3d9ab5c5a8b1d2e1!2sMirissa%2C%20Sri%20Lanka!5e0!3m2!1sen!2s!4v1699999999999!5m2!1sen!2s"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1984.2065539146085!2d80.480329690375!3d5.9376582520721515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae13fe23759664d%3A0x2a363213450d942f!2sMirissa%20Snorkeling%20Experience!5e0!3m2!1sen!2slk!4v1764602062643!5m2!1sen!2slk"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Mirissa Location"
+                title="Mirissa in Snorkeling Activities Location"
               />
             </div>
           </motion.div>

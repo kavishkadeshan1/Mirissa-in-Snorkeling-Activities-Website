@@ -11,13 +11,267 @@
 
 html {
   scroll-behavior: smooth;
+  /* Fix mobile scrolling issues */
+  -webkit-overflow-scrolling: touch;
+  overflow-x: hidden;
 }
 
 body {
   font-family: 'Montserrat', sans-serif;
   background-color: #F4E8D5;
   color: #4A2C18;
-  overflow-x: hidden;
+  /* Fix mobile scrolling */
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: none;
+  position: relative;
+  min-height: 100vh;
+  min-height: -webkit-fill-available;
+}
+
+/* Fix iOS 100vh issue */
+@supports (-webkit-touch-callout: none) {
+  body {
+    min-height: -webkit-fill-available;
+  }
+}
+
+/* Fix mobile horizontal scroll issues */
+/* #root overflow removed to prevent scroll locking */
+#root {
+  width: 100%;
+}
+
+/* ============================================================
+   SMOOTH ANIMATIONS & TRANSITIONS
+   ============================================================ */
+
+/* Global smooth transitions */
+a, button, .card-hover, img {
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Smooth image loading */
+img {
+  opacity: 1;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+img:hover {
+  transform: scale(1.02);
+}
+
+/* Pulse animation for CTAs */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(255, 154, 50, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(255, 154, 50, 0.8);
+  }
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.float-animation {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Shimmer effect for loading */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, #F4E8D5 25%, #FFE4C4 50%, #F4E8D5 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Bounce animation */
+@keyframes bounce-subtle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.bounce-subtle {
+  animation: bounce-subtle 2s ease-in-out infinite;
+}
+
+/* Rotate animation */
+@keyframes rotate-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotate-slow {
+  animation: rotate-slow 20s linear infinite;
+}
+
+/* Scale on hover */
+.hover-scale {
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+}
+
+/* Tilt effect on hover */
+.hover-tilt {
+  transition: transform 0.4s ease;
+}
+
+.hover-tilt:hover {
+  transform: perspective(1000px) rotateX(5deg) rotateY(-5deg);
+}
+
+/* Glow effect */
+@keyframes glow {
+  0%, 100% {
+    filter: drop-shadow(0 0 5px rgba(255, 154, 50, 0.5));
+  }
+  50% {
+    filter: drop-shadow(0 0 20px rgba(255, 154, 50, 0.8));
+  }
+}
+
+.glow-effect {
+  animation: glow 2s ease-in-out infinite;
+}
+
+/* Ripple effect for buttons */
+.ripple {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.ripple:active::after {
+  width: 300px;
+  height: 300px;
+}
+
+/* Slide up animation */
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-up {
+  animation: slide-up 0.6s ease forwards;
+}
+
+/* Fade in animation */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fade-in {
+  animation: fade-in 0.8s ease forwards;
+}
+
+/* Stagger children animation delay */
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+.stagger-5 { animation-delay: 0.5s; }
+.stagger-6 { animation-delay: 0.6s; }
+
+/* Smooth scroll reveal */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.scroll-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Interactive card 3D effect */
+.card-3d {
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  transform-style: preserve-3d;
+}
+
+.card-3d:hover {
+  transform: translateY(-15px) rotateX(5deg);
+  box-shadow: 0 30px 60px rgba(74, 44, 24, 0.3);
+}
+
+/* Magnetic button effect */
+.magnetic-btn {
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Underline animation for links */
+.underline-animation {
+  position: relative;
+}
+
+.underline-animation::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #FF9A32, #FFB366);
+  transition: width 0.4s ease;
+}
+
+.underline-animation:hover::after {
+  width: 100%;
 }
 
 /* Custom Scrollbar */
@@ -30,12 +284,13 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #4A2C18;
+  background: linear-gradient(180deg, #4A2C18, #5D3A22);
   border-radius: 5px;
+  transition: background 0.3s ease;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #5D3A22;
+  background: linear-gradient(180deg, #5D3A22, #6B4423);
 }
 
 /* Selection */
@@ -189,36 +444,160 @@ body {
   @apply translate-x-full;
 }
 /* REAL FIX — override Tailwind sizes for logo wrapper (motion.div) */
-@media (max-width: 768px) {
+/* ============================================================
+   BASE — ULTRA SMALL PHONES (iPhone SE / 320–359px)
+   ============================================================ */
+.hero-logo {
+  width: 85px;
+  height: 85px;
+  padding: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2), 
+              inset 0 0 10px rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
-  /* Target the logo wrapper */
-  .space-y-8 > div:first-child {
-    width: 300px !important;   /* increase size */
-    height: 300px !important;  /* increase size */
-    margin-top: -40px !important; /* move upward */
-  }
+.hero-logo-wrapper {
+  margin-top: -5px;
 }
-@media (max-width: 700px) {
 
-  /* Target the logo wrapper */
-  .space-y-8 > div:first-child {
-    width: 250px !important;   /* increase size */
-    height: 250px !important;  /* increase size */
-    margin-top: -40px !important; /* move upward */
-  
-  }
-}
-@media (min-width: 768px) and (max-width: 1023px) {
+/* ============================================================
+   SMALL PHONES — iPhone 6–14, Samsung A series (360–420px)
+   ============================================================ */
+@media (min-width: 360px) and (max-width: 411px) {
   .hero-logo {
-    width: 350px !important;
-    height: 350px !important;
-    margin-top: -20px !important;
+    width: 130px;
+    height: 130px;
+    padding: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.25), 
+                inset 0 0 12px rgba(255, 255, 255, 0.1);
+  }
+  .hero-logo-wrapper {
+    margin-top: 23px;
   }
 }
- @media (min-width: 1025px) {
+
+/* ============================================================
+   MEDIUM PHONES — iPhone 12/13/14 Pro Max, Samsung S22–S24
+   Pixel 6–8 Pro (421–480px)
+   ============================================================ */
+@media (min-width: 412px) and (max-width: 480px) {
   .hero-logo {
-    width: 420px !important;
-    height: 420px !important;
+    width: 200px;
+    height: 200px;
+    padding: 6px;
+    border: 3px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.3), 
+                inset 0 0 15px rgba(255, 255, 255, 0.15);
+  }
+  .hero-logo-wrapper {
+    margin-top: 20px;
   }
 }
- 
+
+/* ============================================================
+   LARGE PHONES — Samsung Ultra, iPhone 15/16 Plus (481–540px)
+   ============================================================ */
+@media (min-width: 481px) and (max-width: 540px) {
+  .hero-logo {
+    width: 180px;
+    height: 180px;
+    padding: 10px;
+    border: 3px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.3), 
+                inset 0 0 15px rgba(255, 255, 255, 0.15);
+  }
+}
+
+/* ============================================================
+   XL PHONES — 2024–2025 models, Foldables (541–640px)
+   ============================================================ */
+@media (min-width: 541px) and (max-width: 640px) {
+  .hero-logo {
+    width: 200px;
+    height: 200px;
+    padding: 12px;
+    border: 3px solid rgba(255, 255, 255, 0.45);
+    box-shadow: 0 0 35px rgba(255, 255, 255, 0.35), 
+                inset 0 0 18px rgba(255, 255, 255, 0.15);
+  }
+}
+
+/* ============================================================
+   SMALL TABLETS / FOLD PHONES (641–768px)
+   ============================================================ */
+@media (min-width: 641px) and (max-width: 768px) {
+  .hero-logo {
+    width: 180px;
+    height: 180px;
+    padding: 5px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.4), 
+                inset 0 0 20px rgba(255, 255, 255, 0.2);
+  }
+  .hero-logo-wrapper {
+    margin-top: 6px;
+  }
+}
+
+/* ============================================================
+   TABLET LANDSCAPE (769–1024px)
+   ============================================================ */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hero-logo {
+    width: 200px;
+    height: 200px;
+    padding: 16px;
+    border: 4px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 0 45px rgba(255, 255, 255, 0.4), 
+                inset 0 0 22px rgba(255, 255, 255, 0.2);
+  }
+}
+
+/* ============================================================
+   SMALL DESKTOPS (1025–1280px)
+   ============================================================ */
+@media (min-width: 1025px) and (max-width: 1280px) {
+  .hero-logo {
+    width: 230px;
+    height: 230px;
+    padding: 18px;
+    border: 5px solid rgba(255, 255, 255, 0.55);
+    box-shadow: 0 0 50px rgba(255, 255, 255, 0.45), 
+                inset 0 0 25px rgba(255, 255, 255, 0.2);
+  }
+}
+
+/* ============================================================
+   LARGE DESKTOPS (1281–1536px)
+   ============================================================ */
+@media (min-width: 1281px) and (max-width: 1536px) {
+  .hero-logo {
+    width: 260px;
+    height: 260px;
+    padding: 20px;
+    border: 5px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 0 55px rgba(255, 255, 255, 0.5), 
+                inset 0 0 28px rgba(255, 255, 255, 0.25);
+  }
+}
+
+/* ============================================================
+   ULTRAWIDE / 4K MONITORS (1537px+)
+   ============================================================ */
+@media (min-width: 1537px) {
+  .hero-logo {
+    width: 300px;
+    height: 300px;
+    padding: 22px;
+    border: 6px solid rgba(255, 255, 255, 0.65);
+    box-shadow: 0 0 60px rgba(255, 255, 255, 0.55), 
+                inset 0 0 30px rgba(255, 255, 255, 0.3);
+  }
+}

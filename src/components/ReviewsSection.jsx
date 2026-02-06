@@ -126,6 +126,31 @@ function ReviewsSection() {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8 }}
         >
+          {/* Trust Badge */}
+          <motion.div
+            className="flex flex-wrap items-center justify-center gap-4 mb-6"
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={isInView ? { opacity: 1, scale: 1 } : {}}
+            transition={{ duration: 0.5 }}
+          >
+            <div className="flex items-center gap-2 bg-cream/10 backdrop-blur-sm px-4 py-2 rounded-full">
+              <img src="https://www.google.com/favicon.ico" alt="Google" className="w-4 h-4" />
+              <span className="text-cream text-sm font-medium">4.9 ★ on Google</span>
+            </div>
+            <a 
+              href="https://www.tripadvisor.com/Attraction_Review-g1407334-d34047407-Reviews-Mirissa_Snorkeling_Experience-Mirissa_Southern_Province.html" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 bg-cream/10 backdrop-blur-sm px-4 py-2 rounded-full hover:bg-cream/20 transition-colors"
+            >
+              <img src="https://static.tacdn.com/img2/brand_refresh/Tripadvisor_logoset_solid_green.svg" alt="TripAdvisor" className="w-4 h-4" />
+              <span className="text-cream text-sm font-medium">Rated on TripAdvisor</span>
+            </a>
+            <div className="flex items-center gap-2 bg-cream/10 backdrop-blur-sm px-4 py-2 rounded-full">
+              <span className="text-cream text-sm font-medium">5000+ Happy Tourists</span>
+            </div>
+          </motion.div>
+          
           <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-cream mb-4 text-shadow">
             {t('reviews.title')}
           </h2>

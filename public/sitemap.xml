@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mirissasnorkelingexperience.com/</loc>
+    <lastmod>2025-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirissasnorkelingexperience.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirissasnorkelingexperience.com/"/>
+    <image:image>
+      <image:loc>https://mirissasnorkelingexperience.com/og-image.jpg</image:loc>
+      <image:title>Mirissa Snorkeling Experience - Sea Turtle Tours Sri Lanka</image:title>
+      <image:caption>Swim with sea turtles in Mirissa, Sri Lanka - Best snorkeling tours from $17</image:caption>
+      <image:geo_location>Mirissa, Sri Lanka</image:geo_location>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mirissasnorkelingexperience.com/tours</loc>
+    <lastmod>2025-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://mirissasnorkelingexperience.com/og-image.jpg</image:loc>
+      <image:title>Mirissa Snorkeling Tours - Turtle, Night &amp; Whale Tours</image:title>
+      <image:caption>Book turtle snorkeling, night snorkeling, whale watching tours in Mirissa</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mirissasnorkelingexperience.com/book</loc>
+    <lastmod>2025-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://mirissasnorkelingexperience.com/og-image.jpg</image:loc>
+      <image:title>Book Mirissa Snorkeling Tours Online</image:title>
+      <image:caption>Easy online booking for all Mirissa snorkeling and diving tours</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mirissasnorkelingexperience.com/about</loc>
+    <lastmod>2025-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://mirissasnorkelingexperience.com/og-image.jpg</image:loc>
+      <image:title>About Mirissa Snorkeling Experience Team</image:title>
+      <image:caption>Local guides with 10+ years experience in Mirissa snorkeling</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mirissasnorkelingexperience.com/gallery</loc>
+    <lastmod>2025-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://mirissasnorkelingexperience.com/og-image.jpg</image:loc>
+      <image:title>Mirissa Snorkeling Photo Gallery</image:title>
+      <image:caption>Underwater photos and videos from Mirissa turtle snorkeling tours</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mirissasnorkelingexperience.com/contact</loc>
+    <lastmod>2025-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://mirissasnorkelingexperience.com/og-image.jpg</image:loc>
+      <image:title>Contact Mirissa Snorkeling Experience</image:title>
+      <image:caption>WhatsApp, phone and email contact for Mirissa snorkeling bookings</image:caption>
+    </image:image>
+  </url>
+</urlset>

@@ -11,10 +11,11 @@ function FAQ() {
 
   const faqs = [
     { question: t('faq.q1'), answer: t('faq.a1') },
-    { question: t('faq.q2'), answer: t('faq.a2') },
-    { question: t('faq.q3'), answer: t('faq.a3') },
     { question: t('faq.q4'), answer: t('faq.a4') },
     { question: t('faq.q5'), answer: t('faq.a5') },
+    { question: 'What marine life can I see during Mirissa snorkeling?', answer: 'During your Mirissa snorkeling tours, you can see sea turtles, tropical fish, rays, octopus, seahorses, coral reefs, dolphins, and during whale season (November-April), sperm whales. Our guides know the best Mirissa diving spots for maximum marine encounters.' },
+    { question: 'Is Mirissa in Snorkeling Activities suitable for beginners?', answer: 'Yes! Mirissa in Snorkeling Activities welcomes beginners. We offer guided snorkeling tours perfect for first-timers. Unlike scuba diving, snorkeling requires no certification. We provide all equipment and professional instruction at the best Mirissa beach snorkeling location.' },
+    { question: 'What makes Mirissa in Snorkeling Activities different?', answer: 'Mirissa in Snorkeling Activities has 10+ years of expertise in diving and snorkeling tours. We focus on marine conservation, use eco-friendly practices, employ certified local guides, and guarantee safety with 100% professional standards. We offer the best snorkeling Mirissa has to offer.' },
   ]
 
   const toggleFAQ = (index) => {

@@ -1,0 +1,68 @@
+{
+  "name": "Mirissa Snorkeling Experience",
+  "short_name": "Mirissa Snorkeling",
+  "description": "Best Turtle Snorkeling & Diving Tours in Mirissa, Sri Lanka. Swim with sea turtles from $17. Night snorkeling, whale watching, scuba diving & fishing trips.",
+  "start_url": "/",
+  "scope": "/",
+  "id": "mirissa-snorkeling-experience",
+  "icons": [
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#FF9A32",
+  "background_color": "#F4E8D5",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["travel", "tourism", "sports", "lifestyle", "entertainment"],
+  "iarc_rating_id": "",
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Book a Tour",
+      "short_name": "Book Now",
+      "description": "Book your snorkeling tour instantly",
+      "url": "/book",
+      "icons": [{ "src": "/android-chrome-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "View Tours",
+      "short_name": "Tours",
+      "description": "Explore all available tours",
+      "url": "/tours",
+      "icons": [{ "src": "/android-chrome-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Contact Us",
+      "short_name": "Contact",
+      "description": "Get in touch via WhatsApp or email",
+      "url": "/contact",
+      "icons": [{ "src": "/android-chrome-192x192.png", "sizes": "192x192" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/og-image.jpg",
+      "sizes": "1200x630",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Mirissa Snorkeling Experience Homepage"
+    }
+  ]
+}
